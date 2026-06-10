@@ -1,0 +1,9 @@
+ultralytics>=8.4.0
+torch>=2.0.0
+torchvision>=0.15.0
+opencv-python>=4.8.0
+pillow>=10.0.0
+onnx>=1.12.0,<2.0.0
+onnxruntime>=1.26.0
+onnxslim>=0.1.82
+matplotlib>=3.3.0

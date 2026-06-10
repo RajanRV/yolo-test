@@ -1,0 +1,62 @@
+{
+  "model": "yolo11n.onnx",
+  "image": "image.png",
+  "annotated_image": "E:\\closedigit\\yolo_pytotch_to_onnx\\yolo-assessment\\outputs\\onnx_result.jpg",
+  "detections": [
+    {
+      "class": "giraffe",
+      "class_id": 23,
+      "confidence": 0.9515,
+      "bbox": {
+        "x1": 434.0,
+        "y1": 90.0,
+        "x2": 757.1,
+        "y2": 433.2
+      }
+    },
+    {
+      "class": "giraffe",
+      "class_id": 23,
+      "confidence": 0.9483,
+      "bbox": {
+        "x1": 94.5,
+        "y1": 87.7,
+        "x2": 272.2,
+        "y2": 443.8
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.9019,
+      "bbox": {
+        "x1": 274.8,
+        "y1": 284.9,
+        "x2": 473.7,
+        "y2": 440.1
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.8473,
+      "bbox": {
+        "x1": 458.4,
+        "y1": 309.2,
+        "x2": 538.8,
+        "y2": 431.6
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.3133,
+      "bbox": {
+        "x1": 315.2,
+        "y1": 305.3,
+        "x2": 346.1,
+        "y2": 331.0
+      }
+    }
+  ]
+}

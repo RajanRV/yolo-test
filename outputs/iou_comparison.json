@@ -1,0 +1,139 @@
+{
+  "image": "image.png",
+  "pytorch_model": "yolo11n.pt",
+  "onnx_model": "yolo11n.onnx",
+  "pytorch_detection_count": 5,
+  "onnx_detection_count": 5,
+  "matched_pairs": 5,
+  "mean_iou": 0.996,
+  "min_iou": 0.9929,
+  "matches": [
+    {
+      "class": "giraffe",
+      "class_id": 23,
+      "iou": 0.9985,
+      "pytorch": {
+        "confidence": 0.9491,
+        "bbox": {
+          "x1": 434.1,
+          "y1": 90.2,
+          "x2": 757.0,
+          "y2": 433.3
+        }
+      },
+      "onnx": {
+        "confidence": 0.9515,
+        "bbox": {
+          "x1": 434.0,
+          "y1": 90.0,
+          "x2": 757.1,
+          "y2": 433.2
+        }
+      },
+      "confidence_delta": 0.0024
+    },
+    {
+      "class": "giraffe",
+      "class_id": 23,
+      "iou": 0.9969,
+      "pytorch": {
+        "confidence": 0.9451,
+        "bbox": {
+          "x1": 94.6,
+          "y1": 87.9,
+          "x2": 272.3,
+          "y2": 444.3
+        }
+      },
+      "onnx": {
+        "confidence": 0.9483,
+        "bbox": {
+          "x1": 94.5,
+          "y1": 87.7,
+          "x2": 272.2,
+          "y2": 443.8
+        }
+      },
+      "confidence_delta": 0.0032
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "iou": 0.9949,
+      "pytorch": {
+        "confidence": 0.8884,
+        "bbox": {
+          "x1": 274.8,
+          "y1": 284.9,
+          "x2": 473.7,
+          "y2": 440.9
+        }
+      },
+      "onnx": {
+        "confidence": 0.9019,
+        "bbox": {
+          "x1": 274.8,
+          "y1": 284.9,
+          "x2": 473.7,
+          "y2": 440.1
+        }
+      },
+      "confidence_delta": 0.0135
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "iou": 0.9967,
+      "pytorch": {
+        "confidence": 0.848,
+        "bbox": {
+          "x1": 458.4,
+          "y1": 309.2,
+          "x2": 539.0,
+          "y2": 431.7
+        }
+      },
+      "onnx": {
+        "confidence": 0.8473,
+        "bbox": {
+          "x1": 458.4,
+          "y1": 309.2,
+          "x2": 538.8,
+          "y2": 431.6
+        }
+      },
+      "confidence_delta": 0.0007
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "iou": 0.9929,
+      "pytorch": {
+        "confidence": 0.307,
+        "bbox": {
+          "x1": 315.1,
+          "y1": 305.3,
+          "x2": 346.1,
+          "y2": 331.1
+        }
+      },
+      "onnx": {
+        "confidence": 0.3133,
+        "bbox": {
+          "x1": 315.2,
+          "y1": 305.3,
+          "x2": 346.1,
+          "y2": 331.0
+        }
+      },
+      "confidence_delta": 0.0063
+    }
+  ],
+  "outputs": {
+    "comparison": "E:\\closedigit\\yolo_pytotch_to_onnx\\yolo-assessment\\outputs\\comparison.jpg",
+    "side_by_side": "E:\\closedigit\\yolo_pytotch_to_onnx\\yolo-assessment\\outputs\\side_by_side.jpg",
+    "overlay_comparison": "E:\\closedigit\\yolo_pytotch_to_onnx\\yolo-assessment\\outputs\\overlay_comparison.jpg",
+    "iou_chart": "E:\\closedigit\\yolo_pytotch_to_onnx\\yolo-assessment\\outputs\\iou_chart.png",
+    "summary_chart": "E:\\closedigit\\yolo_pytotch_to_onnx\\yolo-assessment\\outputs\\summary_chart.png"
+  }
+}
